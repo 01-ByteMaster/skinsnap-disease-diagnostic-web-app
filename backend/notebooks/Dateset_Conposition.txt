@@ -1,0 +1,36 @@
+raw:
+HAM10000_images_part1 -- 5000
+HAM10000_images_part2 -- 5015
+
+processed :
+train :
+akiec -- 262
+bcc   -- 411
+bkl   -- 879
+df    -- 92
+mel   -- 890
+nv    -- 5364
+vasc  -- 114
+
+
+validation : 
+akiec -- 33
+bcc   -- 51
+bkl   -- 110
+df    -- 12
+mel   -- 111
+nv    -- 670
+vasc  -- 14
+
+
+
+test :
+
+akiec --  32
+bcc   --  52
+bkl   --  110
+df    --  11
+mel   --  112
+nv    --  671
+vasc  --  14
+
